@@ -1,0 +1,7 @@
+APK_DOWNLOAD/
+    app-debug.apk
+
+.build-outputs/
+    app-debug.apk
+
+jononi-telecom-with-debug-apk.zip
